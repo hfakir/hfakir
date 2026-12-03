@@ -17,7 +17,7 @@
 - [Meta iOS Developer](https://coursera.org/verify/professional-cert/JZWJPCJSLOJ7)
 - [IBM RAG and Agentic AI](https://coursera.org/verify/professional-cert/HN1WZX4H1VZD)
 - [Building AI Agents and Agentic Workflows](https://coursera.org/verify/specialization/7H0BSG1DXLOH)
-- [IBM DevOps and Software Engineering](https://www.coursera.org/professional-certificates/devops-and-software-engineering)
+- [Continuous Integration and Continuous Delivery (CI/CD)](https://coursera.org/verify/HQNMOTY1TLZA)
 
 ---
 [![](https://komarev.com/ghpvc/?username=hfakir&icon=0&color=blue)](https://visitcount.itsvg.in)
