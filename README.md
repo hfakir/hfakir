@@ -19,6 +19,8 @@
 - [Building AI Agents and Agentic Workflows](https://coursera.org/verify/specialization/7H0BSG1DXLOH)
 - [IBM DevOps and Software Engineering](https://coursera.org/account/accomplishments/specialization/XCSZYRXGDJGX)
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=hfakir&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
 ---
 [![](https://komarev.com/ghpvc/?username=hfakir&icon=0&color=blue)](https://visitcount.itsvg.in)
-```[cite: 44]
+```[cite: 44, 45, 46]
