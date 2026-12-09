@@ -1,3 +1,4 @@
+<img width="640" height="360" alt="coding" src="https://github.com/user-attachments/assets/63a23928-9815-4771-8f61-8ca5d9b87840" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
