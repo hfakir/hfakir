@@ -7,6 +7,10 @@
 # 💫 About Me:
 📱 Building iOS & mobile apps (Meta iOS Developer certified)<br>☁️ IBM DevOps & Software Engineering — CI/CD, Docker, OpenShift, Kubernetes & Python<br>🤖 Building AI agents & RAG workflows (IBM RAG and Agentic AI)<br>🛠️ Focus: hands-on builds & real projects<br>⚡ Fun fact: Coding with coffee while listening to lofi beats
 
+<br>
+
+![Coding with coffee and lofi](assets/coding.gif)
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hfak.ir) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hichamfakir) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/hfakir) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/hfakir_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fakirrhicham@gmail.com)
 
@@ -21,4 +25,3 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=hfakir&icon=0&color=blue)](https://visitcount.itsvg.in)
-```[cite: 44]
